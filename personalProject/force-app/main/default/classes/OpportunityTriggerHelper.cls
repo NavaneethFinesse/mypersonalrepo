@@ -3,7 +3,8 @@ public with sharing class OpportunityTriggerHelper {
         system.debug('Hey I am the helper for Opportunity');
     }
 
-    public String validateDate(){
+    
+    public String ValidateName(){
         
     }
 }
